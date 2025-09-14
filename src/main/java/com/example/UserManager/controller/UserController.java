@@ -44,13 +44,8 @@ public List<User>getUsuario(){
 }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> deletarUsuario(@PathVariable Long id) {
-        if (repository.existsById(id)) {
-            repository.deleteById(id);
-            return ResponseEntity.noContent().build(); // 204 No Content
-        } else {
-            return ResponseEntity.notFound().build(); // 404 Not Found
-        }
+    public void deletarUsuario(@PathVariable Long id) {
+        repository.deleteById(id);
     }
 
 

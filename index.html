@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciador de Usuários</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Lista de Usuários</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nome</th>
+          <th>Email</th>
+          <th>Telefone</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody id="userTable"></tbody>
+    </table>
+
+    <h2>Cadastrar Novo Usuário</h2>
+<div class="form">
+  <input type="text" id="createNome" placeholder="Nome">
+  <input type="email" id="createEmail" placeholder="Email">
+  <input type="text" id="createTelefone" placeholder="Telefone">
+  <button onclick="createUser()">Cadastrar</button>
+</div>
+
+
+    <h2>Atualizar Usuário</h2>
+    <div class="form">
+      <input type="number" id="updateId" placeholder="ID">
+      <input type="text" id="updateNome" placeholder="Nome">
+      <input type="email" id="updateEmail" placeholder="Email">
+      <input type="text" id="updateTelefone" placeholder="Telefone">
+      <button onclick="updateUser()">Atualizar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
